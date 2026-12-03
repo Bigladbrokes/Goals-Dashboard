@@ -31,4 +31,4 @@ Order: investigator -> builder -> verifier. Never run builder in parallel with a
 - [x] Round 2 (labels course/instructor + id-collision guard): builder done, verifier 6/6 pass incl. PDF paths; --rebuild-before-guard bug fixed by manager (guard now runs before delete; py_compile ok, fix itself not re-run)
 - Open: old records in real db still lack course/instructor (needs backup of db/ + backfill, user approval); instructor blank for ~30 srt clips; real Ollama + --ocr-only untested
 - (round 1) Not verified: PDF/OCR paths, real Ollama embeddings, appended cues to existing srt, project tests (none exist)
-- [ ] Tick steps[6] + update.py
+- [x] Tick steps[6] + update.py
